@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hades",
+  "version": "${version}",
+  "name": "Hades Client",
+  "description": "A clean client-side utility and visual mod.",
+  "authors": ["Hades Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.hades.client.HadesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
